@@ -1,0 +1,19 @@
+{
+  "arch": {
+    "photos": 4,
+    "best_single_photo_usable_pct": 81.3,
+    "merged_usable_pct": 98.5,
+    "dynamic_range_stops": 18.4
+  },
+  "church": {
+    "photos": 5,
+    "best_single_photo_usable_pct": 98.2,
+    "merged_usable_pct": 98.5,
+    "dynamic_range_stops": 14.9,
+    "exposure_estimate_error_stops": 1.26
+  },
+  "ghost_test": {
+    "log_error_without_removal": 2.414,
+    "log_error_with_removal": 0.548
+  }
+}
